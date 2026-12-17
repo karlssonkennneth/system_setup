@@ -61,3 +61,6 @@
 ;; Pulls in acp + shell-maker as dependencies. Requires the external bridge:
 ;;   npm install -g @agentclientprotocol/claude-agent-acp
 (package! agent-shell)
+
+;; Inline git blame for the current line.
+(package! blamer)

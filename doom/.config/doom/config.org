@@ -169,6 +169,18 @@ The first time you use it you need to run these two commands once:
               ("C-TAB" . copilot-accept-completion)))
 #+end_src
 
+* Git
+** blamer
+Inline git blame for the current line, shown as a faint annotation
+after the line. Enabled globally; toggle with =M-x global-blamer-mode=.
+
+#+begin_src emacs-lisp
+(use-package! blamer
+  :defer 10
+  :config
+  (global-blamer-mode 1))
+#+end_src
+
 * Email
 ** Load path
 #+begin_src emacs-lisp
